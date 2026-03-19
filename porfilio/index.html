@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivani Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>Shivani</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h2>Hello, I'm Shivani 👋</h2>
+    <p>Aspiring Web Developer</p>
+    <button onclick="scrollToContact()">Hire Me</button>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am pursuing MCA and passionate about web development. 
+        I enjoy creating responsive and user-friendly websites.
+    </p>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <p>MCA - Kakatiya University (2024–2026)</p>
+    </div>
+    <div class="card">
+        <p>BSc Computer Science</p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">React (Basic)</div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Phishing Email Detection</h3>
+        <p>Machine learning project to detect phishing emails.</p>
+    </div>
+
+    <div class="card">
+        <h3>Idea Browser</h3>
+        <p>Frontend project to explore startup ideas.</p>
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" id="name">
+        <input type="email" placeholder="Your Email" id="email">
+        <textarea placeholder="Your Message" id="message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Shivani | Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

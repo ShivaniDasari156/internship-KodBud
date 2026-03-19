@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Webpage</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="animate__animated animate__fadeInDown">
+    <h1>My Animated Page</h1>
+</header>
+
+<!-- Hero Section -->
+<section class="hero animate__animated animate__fadeIn">
+    <h2>Welcome to My Website 🚀</h2>
+    <p>This page includes smooth animations and modern UI.</p>
+    <button>Explore</button>
+</section>
+
+<!-- Cards Section -->
+<div class="container">
+
+    <div class="card animate__animated animate__fadeInUp">
+        <h3>Fast</h3>
+        <p>Quick loading and smooth animations.</p>
+    </div>
+
+    <div class="card animate__animated animate__fadeInUp">
+        <h3>Responsive</h3>
+        <p>Works on mobile and desktop devices.</p>
+    </div>
+
+    <div class="card animate__animated animate__fadeInUp">
+        <h3>Modern</h3>
+        <p>Clean and attractive design.</p>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="animate__animated animate__fadeInUp">
+    <p>© 2026 Animated Website</p>
+</footer>
+
+</body>
+</html>
